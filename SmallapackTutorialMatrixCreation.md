@@ -8,44 +8,49 @@ The reader shall already be aware of available matrix classes <a href='Smallapac
 
 <b>Creating a matrix initialized with zeroes</b> (like <i>matlab</i> <code>zeros(m,n)</code>)<br>
 <br>
-<blockquote>
 Suppose you want to create a 3 rows by 2 columns matrices of double:<br>
+
 ```Smalltalk
 LapackDGEMatrix nrow: 3 ncol: 2.
 ```
 
 A synonym compatible with Smallpack protocol is:<br>
+
 ```Smalltalk
 LapackDGEMatrix nRows: 3 nCols: 2.
 ```
 
 A synonym compatible with Squeak protocol is:<br>
+
 ```Smalltalk
 LapackDGEMatrix rows: 3 columns: 2.
 ```
 
 Another possibility is to specify the shape with a Point or an Array:<br>
+
 ```Smalltalk
 LapackDGEMatrix shape: 3 @ 2.
 LapackDGEMatrix shape: #(3 2).
 ```
 
 When providing a single integer, the shape will be square:<br>
+
 ```Smalltalk
 LapackDGEMatrix shape: 3.
 ```
 
 Also, the message <b>#zeros:</b> is synonym of <b>#shape:</b>, and so is <b>#dimensions:</b>.<br>
+
 ```Smalltalk
 LapackDGEMatrix zeros: 3 @ 2.
 ```
 
 In case of single row or column, just use one keyword:<br>
+
 ```Smalltalk
 LapackDGEMatrix nrow: 3.
 LapackDGEMatrix ncol: 4.
 ```
-</blockquote>
 
 <b>Creating a matrix filled with a unique value</b> (like <i>matlab</i> <code>value*ones(m,n)</code>)<br>
 <br>
