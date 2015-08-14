@@ -1,7 +1,7 @@
 # Introduction #
 
 There are many possibilities available to create a `LapackMatrix`, because Smallapack is compatible with several other matrix library (Smallpack and Squeak for example).<br>
-The reader shall already be aware of available matrix classes <a href='SmallapackTutorialMatrixClass.md'>SmallapackTutorialMatrixClass</a>.<br>
+The reader shall already be aware of available matrix classes <a href='Tutorial_MatrixClass.md'>Tutorial_MatrixClass</a>.<br>
 <br>
 <br>
 <h1>Details</h1>
@@ -73,4 +73,4 @@ Note that for a complex matrix as above both real and imaginary part are drawn.<
 
 <b>Creating a matrix by converting, transforming, extracting another matrix</b>
 
-See <a href='SmallapackTutorialMatrixConverting'>SmallapackTutorialMatrixConverting</a>
+See <a href='Tutorial_MatrixConverting'>Tutorial_MatrixConverting</a>

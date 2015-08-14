@@ -1,6 +1,6 @@
 # Introduction #
 
-In Smallapack, it is possible to create a new matrix from existing matrices. See [SmallapackTutorialMatrixCreation](SmallapackTutorialMatrixCreation) for learning how to create a matrix first.
+In Smallapack, it is possible to create a new matrix from existing matrices. See [Tutorial_MatrixCreation](Tutorial_MatrixCreation) for learning how to create a matrix first.
 
 
 # Details #
