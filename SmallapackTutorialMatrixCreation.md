@@ -73,4 +73,4 @@ Note that for a complex matrix as above both real and imaginary part are drawn.<
 
 <b>Creating a matrix by converting, transforming, extracting another matrix</b>
 
-See <a href='SmallapackTutorialMatrixConverting.md'>SmallapackTutorialMatrixConverting</a>
+See <a href='SmallapackTutorialMatrixConverting'>SmallapackTutorialMatrixConverting</a>

@@ -12,8 +12,10 @@ Extracting a single row/column (like matlab `a(i,:) or a(:,j)`):
 <blockquote><code>(LapackSGEMatrix eye: 3 @ 2) atColumn: 1.</code></blockquote>
 
 Extracting several rows/columns:<br>
-<blockquote><code>(LapackSGEMatrix eye: 5 @ 4) atRows: (1 to: 3).</code><br>
-<code>(LapackSGEMatrix eye: 4 @ 5) atColumns: #(1 2 4).</code></blockquote>
+<blockquote>
+<code>(LapackSGEMatrix eye: 5 @ 4) atRows: (1 to: 3).</code><br>
+<code>(LapackSGEMatrix eye: 4 @ 5) atColumns: #(1 2 4).</code>
+</blockquote>
 
 Extrating an arbitrary sub-matrix:<br>
 <blockquote><code>(LapackSGEMatrix eye: 5 @ 4) atRows: (1 to: 3) atColumns: #(1 2 4).</code><br></blockquote>
