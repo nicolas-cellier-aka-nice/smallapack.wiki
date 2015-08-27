@@ -10,5 +10,5 @@ The first thing is to have an access configured on [Cincom public store](http://
 It is then necessary to open the store repository, select and load the Smallapack bundle.
 
 The last steps are:
-  * get a BLAS/LAPACK dynamic link library [SmallapackPrerequisistes](SmallapackPrerequisistes)
+  * get a BLAS/LAPACK dynamic link library [SmallapackPrerequisites](SmallapackPrerequisites)
   * open the settings and configure the BLAS/LAPACK library names and path

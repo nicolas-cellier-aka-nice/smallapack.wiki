@@ -7,7 +7,7 @@ A first port of Smallapack to Dolphin has been achieved.
 What you need to run Smallapack in Dolphin?
 
   * Dolphin version 5.1 or X6 http://www.object-arts.com/
-  * A BLAS and LAPACK dynamic libraries [SmallapackPrerequisistes](SmallapackPrerequisistes)
+  * A BLAS and LAPACK dynamic libraries [SmallapackPrerequisites](SmallapackPrerequisites)
   * Burning River Complex implementation (zip found at http://www.nls.net/mp/jarvis/Bob/DolphinGoodies.htm)
   * extensions to Complex (Smallapack-ComplexExtensions.pac)
   * the Smallapack packages (Smallapack-External.pac, Smallapack-Algorithm.pac, Smallapack-Matrix.pac, Smallapack-SUnitTests.pac)

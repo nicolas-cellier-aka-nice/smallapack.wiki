@@ -59,6 +59,6 @@ The package Smallapack-Builder is not mandatory. it is just a helper that helps 
 
 **The BLAS/LAPACK libraries**
 
-Some dynamic libraries must be provided [SmallapackPrerequisistes](SmallapackPrerequisistes).
+Some dynamic libraries must be provided [SmallapackPrerequisites](SmallapackPrerequisites).
 They must be found on the path used by Squeak FFI (I generally put the DLL in the same directory as the squeak .image).
 And their name must be matching the Smalltalk declaration in #moduleName (you'll have to adapt one or the other).

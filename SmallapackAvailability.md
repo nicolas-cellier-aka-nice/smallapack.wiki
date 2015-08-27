@@ -14,4 +14,4 @@ The version for Squeak and Pharo can be found on Squeaksource at http://www.sque
 
 The version for Dolphin is composed by packages downloadable from this site.
 
-Anyone interested in porting the package to other dialects is welcomed and can obtain support from the author, see the [Prerequisites](SmallapackPrerequisistes).
+Anyone interested in porting the package to other dialects is welcomed and can obtain support from the author, see the [Prerequisites](SmallapackPrerequisites).
