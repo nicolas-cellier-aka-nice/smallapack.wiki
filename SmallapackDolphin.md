@@ -20,11 +20,10 @@ The procedure for installing Smallapack is:
   * in Dolphin v7 directory, install the Contributions from github
   * in Dolphin v7 directory, create a 3rdParty sub-directory
   * in 3rdParty install Smallapack from github
-  * in Dolphin v7 directory, install a copy of blas.dll and lapack30.dll 
-Alternatively, arrange to have blas.dll and lapack30.dll in your PATH environment
+  * in Dolphin v7 directory, install a copy of blas.dll and lapack30.dll.<br>Alternatively, arrange to have blas.dll and lapack30.dll in your PATH environment
   * then load the packages in appropriate order as described above
 
-  Smallapack was also known to work previously on Dolphin version 5.1 or X6 http://www.object-arts.com/ but currently no effort will be made to support backward compatibility.
+Smallapack was also known to work previously on Dolphin version 5.1 or X6 http://www.object-arts.com/ and might still remain compatible for some time, but no further effort will be made to support backward compatibility.
 
 Port is roughly coming from squeak with regex editing for adapting some behavior and class names...
 
