@@ -35,31 +35,31 @@ vi lapack-3-6-0/BLAS/SRC/xerbla.f
 
 Then, open a cmd.exe, change directory where you extracted the Lapack tarball, for me it was:
 
-```DOS .bat
+```dos
 cd c:\\library\\lapack-3.6.0.
 ```
 
 Make sure you have Cmake and Mingw on you PATH, for me it was:
 
-```DOS .bat
+```dos
 set PATH=%PATH%;c:\\MinGW\\bin
 ```
 
 Then run cmake with appropriate options, for me:
 
-```DOS .bat
+```dos
 cmake -G "MinGW Makefiles" -DCBLAS=ON -DBUILD_DEPERCATED=ON -DLAPACKE=ON -DBUILD_SHARED_LIBS=ON
 ```
 
 Then build the solution, for me:
 
-```DOS .bat
+```dos
 mingw32-make
 ```
 
 This should leave the DLL in the bin subdirectory. For Dolphin, I copied these DLL to the Dolphin repository, along with MinGW DLL - which is not necessary if MinGW is on you PATH variable. For me:
 
-```DOS .bat
+```dos
 xcopy bin\\*.dll c:\\dolphin
 copy c:\\MinGW\\bin\\libgcc_s_dw2-1.dll c:\\dolphin
 copy c:\\MinGW\\bin\\libgfortran-3.dll c:\\dolphin
