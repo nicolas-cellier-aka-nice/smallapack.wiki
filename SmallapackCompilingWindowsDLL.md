@@ -1,6 +1,6 @@
 # Introduction #
 
-While lapack and bias are easily found on MacOSX and Linux distributions, it’s not always the case on Windows.<br>
+While lapack and blas are easily found on MacOSX and Linux distributions, it’s not always the case on Windows.<br>
 Therefore, here is an indication for compiling those DLL.
 
 
@@ -48,7 +48,7 @@ set PATH=%PATH%;c:\MinGW\bin
 Then run cmake with appropriate options, for me:
 
 ```dos
-cmake -G "MinGW Makefiles" -DCBLAS=ON -DBUILD_DEPERCATED=ON -DLAPACKE=ON -DBUILD_SHARED_LIBS=ON
+cmake -G "MinGW Makefiles" -DCBLAS=ON -DBUILD_DEPRECATED=ON -DLAPACKE=ON -DBUILD_SHARED_LIBS=ON
 ```
 
 Then build the solution, for me:
