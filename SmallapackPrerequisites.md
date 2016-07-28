@@ -25,7 +25,7 @@ The default implementation for xerbla is to stop the program, which is not suita
 
 One possibility is to override the default version by modifying BLAS source code if you compile BLAS from source, and this is the only option you’ll have on Dolphin.
 
-On Squeak/Pharo/Visualworks, Smallapack will try to load a replacement library (xerbla.dll or libxerbla.so or libxerbla.dylib) containing an alternative xerbla function which avoid modifying BLAS. It is know to work at least on linux and MacOSX, but untested in Windows.
+On Squeak/Pharo/Visualworks, Smallapack will try to load a replacement library (xerbla.dll or libxerbla.so or libxerbla.dylib) containing an alternative xerbla function which avoid modifying BLAS. It is known to work at least on linux and MacOSX, but untested in Windows.
 
 This is a pre-requisite for Smallapack that you need to build before testing Smallapack.
 
