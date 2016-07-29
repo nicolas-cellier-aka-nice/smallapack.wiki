@@ -17,6 +17,10 @@ Netlib provides a default implementation of the BLAS library. But this default i
 
 Note that Mac OSX provides an optimized BLAS/LAPACK in the veclib framework, and this should be installed along with XCode.
 
+Linux distributions generally have a precompiled netlib lapack package, for example you might want to test
+
+    sudo apt-get install liblapack-dev
+
 # about xerbla #
 
 Blas executes the function xerbla when it detects an error in function parameters.
