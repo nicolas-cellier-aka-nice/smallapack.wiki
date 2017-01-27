@@ -3,6 +3,7 @@ Smallapack thus has to declare correctly the interface for calling these functio
 Unfortunately, among the variety of distributions, some of the LAPACK/BLAS libraries uses F2C calling conventions that do not conform to the standard ABI.
 
 F2C does two unusual things:
+
 1. functions that return float are promoted to double
 2. function that return a complex (single or double precision) pass the result via a pointer in 1st argument
 
