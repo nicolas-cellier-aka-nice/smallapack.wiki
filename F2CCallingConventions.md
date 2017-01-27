@@ -20,7 +20,7 @@ It might fail in other architectures too.
 
 Consequently we have to deal with two possible FFI interfaces for the same function depending on compiler and/or compiler options (defeating the purpose of an ABI...).
 
-We can imagine the main reason behind those choices: doing so, the generated code works without having to declare the function prototypes. A clever hack? Maybe... Or a case of EASY versus SIMPLE (the lazy solution wins other the right solution).
+We can imagine the main reason behind those choices: doing so, the generated code works without having to declare the function prototypes. A clever hack? Maybe... Or a case of EASY versus SIMPLE (the lazy solution wins over the right solution).
 Whatever the reasons, a big thanks to F2C for complexifying our world!
 
 In order to work around this problem, some preferences have been added to Smallapack for Squeak and Pharo (Dolphin and VW workarounds are still to come).
