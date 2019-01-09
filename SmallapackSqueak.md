@@ -1,6 +1,6 @@
 # Introduction #
 
-Installing Smallapack on Squeak and Pharo is now automated with Metacello tool, at least in latest Squeak4.5 and Pharo1.4, 2.0 and 3.0 versions. However the BLAS/LAPACK dynamic link library are a pre-requisite.
+Installing Smallapack on Squeak and Pharo is now automated with Metacello tool, at least in Squeak 4.5 up to 5.2 and in Pharo 1.4, 2.0, 3.0, 4.0 and 5.0 versions. However the BLAS/LAPACK dynamic link library are a pre-requisite.
 
 ```Smalltalk
 "In Squeak"
